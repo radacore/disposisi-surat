@@ -1,0 +1,16 @@
+.git
+.github
+.agents
+.env
+node_modules
+.vite
+public/build
+public/hot
+bootstrap/ssr
+risalah-dprd
+risalah-dprd-linux
+storage/framework/air
+storage/framework/air-queue
+storage/app/private/risalah/*
+!storage/app/private/risalah/.gitkeep
+storage/logs/*.log

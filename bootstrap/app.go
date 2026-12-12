@@ -31,6 +31,9 @@ func Options() laravel.Options {
 			Health:   "/up",
 		},
 		Middleware: func(m *laravel.Middleware, cfg *config.Config) {
+			// Traefik (Coolify) terminates TLS on the Docker network.
+			m.Proxies = []string{"10.0.0.0/8", "172.16.0.0/12"}
+
 			m.Web.Append(auth.Session[models.User]{Username: "username"})
 
 			m.Web.Append(inertia.Middleware{
